@@ -1,0 +1,26 @@
+# para este proyecto
+
+node_modules/
+dist/
+.env
+.vscode/
+.DS_Store
+.idea/
+*.log
+coverage/
+# archivos temporales
+*.tmp
+*.swp
+# configuraciones del sistema
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+# archivos de compilación
+build/
+out/
+# dependencias
+vendor/
+# archivos de configuración del editor
+.vscode/settings/.json
+# archivos específicos del sistema operativo y del entorno de desarrollo
+*.sublime-workspace
